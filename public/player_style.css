@@ -1,0 +1,124 @@
+.gs-container {
+    position: fixed;
+    bottom: 50px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 92%;
+    max-width: 1300px;
+
+    background: #0b3fa9;
+    border: 4px solid #4ba3ff;
+    border-radius: 35px;
+
+    padding: 15px;
+    color: white;
+    font-family: Arial, sans-serif;
+    box-shadow: 0 0 25px rgba(0,0,0,0.55);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* -------- Ô tên người chơi -------- */
+.gs-top {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.gs-player {
+    flex: 1;
+    text-align: center;
+    margin: 0 5px;
+    padding: 10px 0;
+    background: #063b93;
+    border-radius: 14px;
+    font-size: 18px;
+    font-weight: bold;
+    /* color: yellow; */
+    color: gray;
+}
+
+
+/* -------- Câu hỏi -------- */
+.gs-question {
+    background: #0056d1;
+    padding: 15px;
+    width: 95%;
+    border-radius: 14px;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+.playing{
+    color: yellow;
+    background: #0b3fa9;
+}
+/* -------- Hàng ô tròn -------- */
+.gs-circles {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 5px;
+}
+
+.circle {
+    width: 32px;
+    height: 32px;
+    background: white;
+    border-radius: 50%;
+    border: 3px solid #c7c7c7;
+}
+
+/* -------- Bảng điểm (vòng tròn bên phải) -------- */
+.gs-score {
+    position: absolute;
+    right: -30px;
+    top: 50%;
+    transform: translateY(-50%);
+    
+    width: 70px;
+    height: 70px;
+    background: #0076ff;
+    border: 4px solid #4ba3ff;
+    border-radius: 50%;
+    color: yellow;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+/* -------- Đồng hồ đếm thời gian -------- */
+.gs-timer {
+    position: absolute;
+    right: 20px;
+    top: -35%;
+    transform: translateY(-50%);
+
+    width: 70px;
+    height: 70px;
+    background: #ffcc00;
+    border: 4px solid #fff06a;
+    border-radius: 50%;
+    color: red;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 32px;
+    font-weight: bold;
+}
+.gs-mode{
+    position: absolute;
+    right: -20px;
+    top: -15%;
+    transform: translateY(-50%);
+    font-size: 32px;
+    font-weight: bold;
+    color: yellow;
+}

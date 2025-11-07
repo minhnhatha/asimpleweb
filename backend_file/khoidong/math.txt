@@ -1,0 +1,2 @@
+Đường tròn đơn vị là đường tròn có bán kính bằng bao nhiêu? * 1
+Khoảng biến thiên của mẫu số liệu 3, 4, 7, 19, 20 bằng bao nhiêu * 17

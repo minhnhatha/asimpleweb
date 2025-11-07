@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Host KVLH</title>
+  <link id="main-style" rel="stylesheet" type="text/css" href="./host_style.css">
+  <link rel="icon" href="./image/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" type="text/css" href="./bootstrap/bootstrap_css.css">
+</head>
+<body>
+  <style id = "StyleGame">
+    body{
+      background-repeat: no-repeat;
+      background-image: url(./image/host_bg.jpg);
+      background-size: 100%;
+      background-color:#C5F0F9; 
+      font-size: 1.8vw;
+    }
+  </style>
+  <div id="TheContainer">
+    <div style="width: 100%; margin-top: 20px; margin-bottom: 20px;" class="text-center" id = "but_start">
+      <button type="button" class="btn btn-success" id="game_start" name="starter" onclick="GameStart()">Bắt đầu trò chơi</button>
+    </div>
+    <br>
+    <h1 style="text-align:center; color: red;" id="show_code"></h1>
+    <br>
+    <h3 style="text-align:center">Danh sách player</h3>
+    <br>
+    <div class="row text-center">
+      <div class="col-1"></div>
+      <div class="col-9 line_board"><strong>Tên</strong></div>
+      <div class="col-1 line_board"></div>
+    </div>
+    <div id = "player_list"></div>
+  </div>
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="./bootstrap/bootstrap_js.js"></script>
+  <script src="./host_script.js" id="scriptjs"></script>
+  
+</body>
+</html>

@@ -1,0 +1,11 @@
+khởi động:
+- văn:1
+- sinh:1
+- lý:1
+- hóa:1
+- địa:1
+- thành ngữ, tục ngữ:1
+- anh:1 (Hiểu biết chung)
+- toán:1
+- tin:1 
+- sử:1

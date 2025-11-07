@@ -1,0 +1,8 @@
+body{
+    overflow-x: hidden;
+}
+.line_board{
+    border-color: black;
+    border-radius: 2px;
+    border-style: groove;
+}
